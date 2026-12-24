@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dimkpikart.github.io/swap-fees-tracker-220/sitemap.xml
